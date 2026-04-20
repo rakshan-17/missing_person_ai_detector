@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# login_config.yml — User credentials for the Missing Person ID System
+#
+# IMPORTANT: Change the default password before deploying!
+# To generate a new bcrypt hash, run in Python:
+#   import bcrypt
+#   print(bcrypt.hashpw(b"your_new_password", bcrypt.gensalt()).decode())
+# ─────────────────────────────────────────────────────────────────────────────
+
+credentials:
+  usernames:
+    admin:
+      email: admin@yourorganization.com
+      name: System Administrator
+      city: Chennai
+      area: Headquarters
+      role: Admin
+      password: '$2b$12$ByZbwxrcvCXVLQO4zjI95OteXToaBiwWDqujsHiKfeGzionz0VqAG'  # default: abc — CHANGE THIS
+
+    officer1:
+      email: officer1@yourorganization.com
+      name: Officer One
+      city: Chennai
+      area: Central Zone
+      role: Officer
+      password: '$2b$12$ByZbwxrcvCXVLQO4zjI95OteXToaBiwWDqujsHiKfeGzionz0VqAG'  # default: abc — CHANGE THIS
+
+cookie:
+  expiry_days: 1
+  key: a8f3d2e1b9c7f4a0e5d6c3b2a1f8e7d4c9b0a3f2e1d8c7b6a5f4e3d2c1b0a9
+  name: missing_person_session
+
+preauthorized:
+  emails:
+    - admin@yourorganization.com
